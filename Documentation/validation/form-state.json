@@ -1,0 +1,213 @@
+{
+	"selectedBatch": null,
+	"selectedPack": null,
+	"draftYieldKg": 4,
+	"draftLevel": "Medium",
+	"packGrams": 250,
+	"packCount": 16,
+	"allocCustomer": "",
+	"allocBags": 10,
+	"draftLot": "L-2026-001",
+	"statusMessage": "Headless form smoke test.",
+	"statusTone": "info",
+	"lots": [
+		{
+			"ID": 1,
+			"lotCode": "L-2026-001",
+			"beanName": "Gedeb Washed",
+			"origin": "Ethiopia",
+			"receivedText": "20.00 kg",
+			"remainingText": "15.00 kg",
+			"remainingKg": 15,
+			"stockText": "Available"
+		},
+		{
+			"ID": 2,
+			"lotCode": "L-2026-002",
+			"beanName": "Huila Anaerobic",
+			"origin": "Colombia",
+			"receivedText": "30.00 kg",
+			"remainingText": "30.00 kg",
+			"remainingKg": 30,
+			"stockText": "Available"
+		},
+		{
+			"ID": 3,
+			"lotCode": "L-2026-003",
+			"beanName": "Kirinyaga AA",
+			"origin": "Kenya",
+			"receivedText": "18.00 kg",
+			"remainingText": "8.00 kg",
+			"remainingKg": 8,
+			"stockText": "Available"
+		},
+		{
+			"ID": 4,
+			"lotCode": "L-2026-004",
+			"beanName": "Decaf EA",
+			"origin": "Colombia",
+			"receivedText": "12.00 kg",
+			"remainingText": "12.00 kg",
+			"remainingKg": 12,
+			"stockText": "Available"
+		}
+	],
+	"batches": [
+		{
+			"ID": 2,
+			"batchCode": "R-2026-002",
+			"roastDateText": "2026-12-25",
+			"greenText": "5.00 kg",
+			"yieldText": "4.00 kg",
+			"beanName": "Gedeb Washed",
+			"lotCode": "L-2026-001"
+		},
+		{
+			"ID": 1,
+			"batchCode": "R-2026-000",
+			"roastDateText": "2026-12-23",
+			"greenText": "10.00 kg",
+			"yieldText": "8.20 kg",
+			"beanName": "Kirinyaga AA",
+			"lotCode": "L-2026-003"
+		}
+	],
+	"lotChoices": [
+		"L-2026-001",
+		"L-2026-002",
+		"L-2026-003",
+		"L-2026-004"
+	],
+	"workspace": {
+		"hasBatch": true,
+		"batchID": 2,
+		"batchCode": "R-2026-002",
+		"roastDateText": "2026-12-25",
+		"roastLevel": "Medium",
+		"notes": "acceptance",
+		"greenKg": 5,
+		"yieldKg": 4,
+		"greenText": "5.00 kg",
+		"yieldText": "4.00 kg",
+		"yieldPctText": "80.0 %",
+		"packCount": 1,
+		"packs": [
+			{
+				"ID": 2,
+				"packCode": "P-2026-002",
+				"packedOnText": "2026-12-25",
+				"bagGrams": 250,
+				"bagCount": 16,
+				"bagText": "16 × 250 g",
+				"packedText": "4.00 kg",
+				"allocated": 16,
+				"remainingBags": 0,
+				"remainingText": "0 of 16 bags free",
+				"remainingBadge": "0"
+			}
+		],
+		"allocs": [
+			{
+				"ID": 2,
+				"allocCode": "A-2026-002",
+				"allocatedOnText": "2026-12-25",
+				"customer": "Harbor Café",
+				"bagCount": 10,
+				"bagText": "10 bags",
+				"packCode": "P-2026-002"
+			},
+			{
+				"ID": 3,
+				"allocCode": "A-2026-003",
+				"allocatedOnText": "2026-12-25",
+				"customer": "Exact fit",
+				"bagCount": 6,
+				"bagText": "6 bags",
+				"packCode": "P-2026-002"
+			}
+		],
+		"totalPackedText": "4.00 kg",
+		"unpackedText": "0.00 kg",
+		"totalBags": 16,
+		"totalAllocated": 16,
+		"remainingBags": 0,
+		"totalBagsText": "16 bags packed",
+		"allocatedText": "16 bags allocated",
+		"remainingBagsText": "0 bags remain",
+		"selectedPackID": 2,
+		"packBags": 16,
+		"packAllocated": 16,
+		"packRemaining": 0,
+		"packRemainingText": "0 of 16 bag(s) free",
+		"canAllocate": false,
+		"packSummary": "Selected pack 2: 0 of 16 bags free",
+		"beanName": "Gedeb Washed",
+		"origin": "Ethiopia",
+		"lotCode": "L-2026-001",
+		"lotID": 1,
+		"flowLot": "L-2026-001 · Gedeb Washed · 15.00 kg left",
+		"flowGreen": "Ethiopia · lot L-2026-001",
+		"flowRoast": "Consumed 5.00 kg → yielded 4.00 kg (80.0 %)",
+		"flowPack": "Packed 4.00 kg in 16 bags · 0.00 kg unpacked",
+		"flowAlloc": "16 bags allocated to wholesale",
+		"flowRemain": "0 bags remain"
+	},
+	"packs": [
+		{
+			"ID": 2,
+			"packCode": "P-2026-002",
+			"packedOnText": "2026-12-25",
+			"bagGrams": 250,
+			"bagCount": 16,
+			"bagText": "16 × 250 g",
+			"packedText": "4.00 kg",
+			"allocated": 16,
+			"remainingBags": 0,
+			"remainingText": "0 of 16 bags free",
+			"remainingBadge": "0"
+		}
+	],
+	"allocs": [
+		{
+			"ID": 2,
+			"allocCode": "A-2026-002",
+			"allocatedOnText": "2026-12-25",
+			"customer": "Harbor Café",
+			"bagCount": 10,
+			"bagText": "10 bags",
+			"packCode": "P-2026-002"
+		},
+		{
+			"ID": 3,
+			"allocCode": "A-2026-003",
+			"allocatedOnText": "2026-12-25",
+			"customer": "Exact fit",
+			"bagCount": 6,
+			"bagText": "6 bags",
+			"packCode": "P-2026-002"
+		}
+	],
+	"selectedPackID": 2,
+	"wBatchCode": "R-2026-002",
+	"wBatchMeta": "Gedeb Washed · lot L-2026-001 · roasted 2026-12-25 · Medium",
+	"wGreenText": "5.00 kg",
+	"wYieldText": "4.00 kg",
+	"wYieldPct": "80.0 %",
+	"wPackedText": "4.00 kg",
+	"wUnpackedText": "0.00 kg",
+	"wTotalBagsText": "16 bags packed",
+	"wAllocatedText": "16 bags allocated",
+	"wRemainingBagsText": "0 bags remain",
+	"wPackFocus": "PACK FOCUS · 0 of 16 bag(s) free",
+	"flowLot": "L-2026-001 · Gedeb Washed · 15.00 kg left",
+	"flowGreen": "Ethiopia · lot L-2026-001",
+	"flowRoast": "Consumed 5.00 kg → yielded 4.00 kg (80.0 %)",
+	"flowPack": "Packed 4.00 kg in 16 bags · 0.00 kg unpacked",
+	"flowAlloc": "16 bags allocated to wholesale",
+	"flowRemain": "0 bags remain",
+	"tutTitle": "1 of 5 — Start with the sample lot",
+	"tutBody": "The Green lots list shows L-2026-001 with 20.00 kg available. The roast draft below is pre-filled to consume 5 kg and yield 4 kg. Choose that lot (or any lot with stock), then press Create roast.",
+	"tutProgress": "STEP 1 OF 5",
+	"tutIsLast": false,
+	"tutNextLabel": "Next step"
+}

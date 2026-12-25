@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE base SYSTEM "http://www.4d.com/dtd/2007/base.dtd" >
+<base name="CoffeeRoastery" uuid="B0000000000000000000000000000001" collation_locale="en">
+	<schema name="DEFAULT_SCHEMA"/>
+	<table name="GreenLots" uuid="A0010000000000000000000000000000" id="1">
+		<field name="ID" uuid="F0010001000000000000000000000000" type="4" unique="true" autosequence="true" not_null="true" id="1"/>
+		<field name="lotCode" uuid="F0010002000000000000000000000000" type="10" limiting_length="40" unique="true" not_null="true" never_null="true" id="2"/>
+		<field name="beanName" uuid="F0010003000000000000000000000000" type="10" limiting_length="120" not_null="true" never_null="true" id="3"/>
+		<field name="origin" uuid="F0010004000000000000000000000000" type="10" limiting_length="120" never_null="true" id="4"/>
+		<field name="receivedKg" uuid="F0010005000000000000000000000000" type="6" not_null="true" never_null="true" id="5"/>
+		<field name="remainingKg" uuid="F0010006000000000000000000000000" type="6" not_null="true" never_null="true" id="6"/>
+		<field name="receivedOn" uuid="F0010007000000000000000000000000" type="8" id="7"/>
+		<field name="notes" uuid="F0010008000000000000000000000000" type="14" never_null="true" id="8"/>
+		<primary_key field_name="ID" field_uuid="F0010001000000000000000000000000"/>
+	</table>
+	<table name="RoastBatches" uuid="A0020000000000000000000000000000" id="2">
+		<field name="ID" uuid="F0020001000000000000000000000000" type="4" unique="true" autosequence="true" not_null="true" id="1"/>
+		<field name="batchCode" uuid="F0020002000000000000000000000000" type="10" limiting_length="40" unique="true" not_null="true" never_null="true" id="2"/>
+		<field name="greenLotID" uuid="F0020003000000000000000000000000" type="4" not_null="true" never_null="true" id="3"/>
+		<field name="roastDate" uuid="F0020004000000000000000000000000" type="8" id="4"/>
+		<field name="greenKg" uuid="F0020005000000000000000000000000" type="6" not_null="true" never_null="true" id="5"/>
+		<field name="yieldKg" uuid="F0020006000000000000000000000000" type="6" not_null="true" never_null="true" id="6"/>
+		<field name="roastLevel" uuid="F0020007000000000000000000000000" type="10" limiting_length="40" never_null="true" id="7"/>
+		<field name="notes" uuid="F0020008000000000000000000000000" type="14" never_null="true" id="8"/>
+		<primary_key field_name="ID" field_uuid="F0020001000000000000000000000000"/>
+	</table>
+	<table name="PackRuns" uuid="A0030000000000000000000000000000" id="3">
+		<field name="ID" uuid="F0030001000000000000000000000000" type="4" unique="true" autosequence="true" not_null="true" id="1"/>
+		<field name="packCode" uuid="F0030002000000000000000000000000" type="10" limiting_length="40" unique="true" not_null="true" never_null="true" id="2"/>
+		<field name="roastBatchID" uuid="F0030003000000000000000000000000" type="4" not_null="true" never_null="true" id="3"/>
+		<field name="packedOn" uuid="F0030004000000000000000000000000" type="8" id="4"/>
+		<field name="bagGrams" uuid="F0030005000000000000000000000000" type="4" not_null="true" never_null="true" id="5"/>
+		<field name="bagCount" uuid="F0030006000000000000000000000000" type="4" not_null="true" never_null="true" id="6"/>
+		<field name="notes" uuid="F0030007000000000000000000000000" type="14" never_null="true" id="7"/>
+		<primary_key field_name="ID" field_uuid="F0030001000000000000000000000000"/>
+	</table>
+	<table name="Allocations" uuid="A0040000000000000000000000000000" id="4">
+		<field name="ID" uuid="F0040001000000000000000000000000" type="4" unique="true" autosequence="true" not_null="true" id="1"/>
+		<field name="allocCode" uuid="F0040002000000000000000000000000" type="10" limiting_length="40" unique="true" not_null="true" never_null="true" id="2"/>
+		<field name="packRunID" uuid="F0040003000000000000000000000000" type="4" not_null="true" never_null="true" id="3"/>
+		<field name="allocatedOn" uuid="F0040004000000000000000000000000" type="8" id="4"/>
+		<field name="customer" uuid="F0040005000000000000000000000000" type="10" limiting_length="120" not_null="true" never_null="true" id="5"/>
+		<field name="bagCount" uuid="F0040006000000000000000000000000" type="4" not_null="true" never_null="true" id="6"/>
+		<field name="notes" uuid="F0040007000000000000000000000000" type="14" never_null="true" id="7"/>
+		<primary_key field_name="ID" field_uuid="F0040001000000000000000000000000"/>
+	</table>
+	<table name="SeedState" uuid="A0050000000000000000000000000000" id="5">
+		<field name="ID" uuid="F0050001000000000000000000000000" type="4" unique="true" autosequence="true" not_null="true" id="1"/>
+		<field name="stateKey" uuid="F0050002000000000000000000000000" type="10" limiting_length="60" unique="true" not_null="true" never_null="true" id="2"/>
+		<field name="stateValue" uuid="F0050003000000000000000000000000" type="14" never_null="true" id="3"/>
+		<primary_key field_name="ID" field_uuid="F0050001000000000000000000000000"/>
+	</table>
+	<relation uuid="D0000000000000000000000000000001" name_Nto1="greenLot" name_1toN="roastBatches" state="1" integrity="reject">
+		<related_field kind="source">
+			<field_ref uuid="F0020003000000000000000000000000" name="greenLotID">
+				<table_ref uuid="A0020000000000000000000000000000" name="RoastBatches"/>
+			</field_ref>
+		</related_field>
+		<related_field kind="destination">
+			<field_ref uuid="F0010001000000000000000000000000" name="ID">
+				<table_ref uuid="A0010000000000000000000000000000" name="GreenLots"/>
+			</field_ref>
+		</related_field>
+	</relation>
+	<relation uuid="D0000000000000000000000000000002" name_Nto1="roastBatch" name_1toN="packRuns" state="1" integrity="reject">
+		<related_field kind="source">
+			<field_ref uuid="F0030003000000000000000000000000" name="roastBatchID">
+				<table_ref uuid="A0030000000000000000000000000000" name="PackRuns"/>
+			</field_ref>
+		</related_field>
+		<related_field kind="destination">
+			<field_ref uuid="F0020001000000000000000000000000" name="ID">
+				<table_ref uuid="A0020000000000000000000000000000" name="RoastBatches"/>
+			</field_ref>
+		</related_field>
+	</relation>
+	<relation uuid="D0000000000000000000000000000003" name_Nto1="packRun" name_1toN="allocations" state="1" integrity="reject">
+		<related_field kind="source">
+			<field_ref uuid="F0040003000000000000000000000000" name="packRunID">
+				<table_ref uuid="A0040000000000000000000000000000" name="Allocations"/>
+			</field_ref>
+		</related_field>
+		<related_field kind="destination">
+			<field_ref uuid="F0030001000000000000000000000000" name="ID">
+				<table_ref uuid="A0030000000000000000000000000000" name="PackRuns"/>
+			</field_ref>
+		</related_field>
+	</relation>
+	<index kind="regular" unique_keys="true" uuid="1692939DEBCE4C17945B2058CE3A9191" type="1">
+		<field_ref uuid="F0020002000000000000000000000000" name="batchCode">
+			<table_ref uuid="A0020000000000000000000000000000" name="RoastBatches"/>
+		</field_ref>
+	</index>
+	<index kind="regular" unique_keys="true" uuid="1B0B4C843CF9414A87E989B32F61E540" type="1">
+		<field_ref uuid="F0050002000000000000000000000000" name="stateKey">
+			<table_ref uuid="A0050000000000000000000000000000" name="SeedState"/>
+		</field_ref>
+	</index>
+	<index kind="regular" unique_keys="true" uuid="262C231A45F74EE493CD9B855F2343D4" type="1">
+		<field_ref uuid="F0040002000000000000000000000000" name="allocCode">
+			<table_ref uuid="A0040000000000000000000000000000" name="Allocations"/>
+		</field_ref>
+	</index>
+	<index kind="regular" unique_keys="true" uuid="5AC14BB25D624E17A8ECF3D0E876EFE1" type="1">
+		<field_ref uuid="F0030002000000000000000000000000" name="packCode">
+			<table_ref uuid="A0030000000000000000000000000000" name="PackRuns"/>
+		</field_ref>
+	</index>
+	<index kind="regular" unique_keys="true" uuid="C0010001000000000000000000000000" type="7">
+		<field_ref uuid="F0010001000000000000000000000000" name="ID">
+			<table_ref uuid="A0010000000000000000000000000000" name="GreenLots"/>
+		</field_ref>
+	</index>
+	<index kind="regular" unique_keys="true" uuid="C0020001000000000000000000000000" type="7">
+		<field_ref uuid="F0020001000000000000000000000000" name="ID">
+			<table_ref uuid="A0020000000000000000000000000000" name="RoastBatches"/>
+		</field_ref>
+	</index>
+	<index kind="regular" uuid="C0020003000000000000000000000000" type="3">
+		<field_ref uuid="F0020003000000000000000000000000" name="greenLotID">
+			<table_ref uuid="A0020000000000000000000000000000" name="RoastBatches"/>
+		</field_ref>
+	</index>
+	<index kind="regular" unique_keys="true" uuid="C0030001000000000000000000000000" type="7">
+		<field_ref uuid="F0030001000000000000000000000000" name="ID">
+			<table_ref uuid="A0030000000000000000000000000000" name="PackRuns"/>
+		</field_ref>
+	</index>
+	<index kind="regular" uuid="C0030003000000000000000000000000" type="3">
+		<field_ref uuid="F0030003000000000000000000000000" name="roastBatchID">
+			<table_ref uuid="A0030000000000000000000000000000" name="PackRuns"/>
+		</field_ref>
+	</index>
+	<index kind="regular" unique_keys="true" uuid="C0040001000000000000000000000000" type="7">
+		<field_ref uuid="F0040001000000000000000000000000" name="ID">
+			<table_ref uuid="A0040000000000000000000000000000" name="Allocations"/>
+		</field_ref>
+	</index>
+	<index kind="regular" uuid="C0040003000000000000000000000000" type="3">
+		<field_ref uuid="F0040003000000000000000000000000" name="packRunID">
+			<table_ref uuid="A0040000000000000000000000000000" name="Allocations"/>
+		</field_ref>
+	</index>
+	<index kind="regular" unique_keys="true" uuid="C0050001000000000000000000000000" type="7">
+		<field_ref uuid="F0050001000000000000000000000000" name="ID">
+			<table_ref uuid="A0050000000000000000000000000000" name="SeedState"/>
+		</field_ref>
+	</index>
+	<index kind="regular" unique_keys="true" uuid="CBF258B10675411DA8B61537D8B7E1A5" type="1">
+		<field_ref uuid="F0010002000000000000000000000000" name="lotCode">
+			<table_ref uuid="A0010000000000000000000000000000" name="GreenLots"/>
+		</field_ref>
+	</index>
+	<base_extra>
+		<journal_file journal_file_enabled="false"/>
+	</base_extra>
+</base>

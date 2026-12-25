@@ -1,0 +1,521 @@
+{
+	"$4d": {
+		"version": "1",
+		"kind": "form"
+	},
+	"windowSizingX": "fixed",
+	"windowSizingY": "fixed",
+	"windowMinWidth": 1080,
+	"windowMinHeight": 780,
+	"windowMaxWidth": 1080,
+	"windowMaxHeight": 780,
+	"width": 1080,
+	"height": 780,
+	"rightMargin": 0,
+	"bottomMargin": 0,
+	"events": [
+		"onLoad",
+		"onUnload"
+	],
+	"windowTitle": "Ember & Oak — Reconciliation Reports",
+	"destination": "detailScreen",
+	"method": "method.4dm",
+	"colorScheme": "light",
+	"pages": [
+		{
+			"objects": {}
+		},
+		{
+			"objects": {
+				"rPaper": {
+					"type": "rectangle",
+					"left": 0,
+					"top": 0,
+					"width": 1080,
+					"height": 780,
+					"fill": "#FAF5EC",
+					"stroke": "transparent",
+					"strokeWidth": 1,
+					"borderRadius": 0
+				},
+				"rHeader": {
+					"type": "rectangle",
+					"left": 0,
+					"top": 0,
+					"width": 1080,
+					"height": 76,
+					"fill": "#2B1B12",
+					"stroke": "transparent",
+					"strokeWidth": 1,
+					"borderRadius": 0
+				},
+				"rAccent": {
+					"type": "rectangle",
+					"left": 0,
+					"top": 76,
+					"width": 1080,
+					"height": 4,
+					"fill": "#C4622D",
+					"stroke": "transparent",
+					"strokeWidth": 1,
+					"borderRadius": 0
+				},
+				"rBrand": {
+					"type": "text",
+					"text": "EMBER & OAK",
+					"left": 24,
+					"top": 14,
+					"width": 420,
+					"height": 32,
+					"fontSize": 26,
+					"fontFamily": "Georgia",
+					"stroke": "#F6EAD8",
+					"textAlign": "left"
+				},
+				"rSub": {
+					"type": "text",
+					"text": "RECONCILIATION REPORTS",
+					"left": 26,
+					"top": 48,
+					"width": 420,
+					"height": 16,
+					"fontSize": 10,
+					"fontFamily": "Helvetica Neue",
+					"stroke": "#D7BFA6",
+					"textAlign": "left",
+					"fontWeight": "bold"
+				},
+				"rBadge": {
+					"type": "input",
+					"dataSource": "Form.statusBadge",
+					"dataSourceTypeHint": "text",
+					"left": 850,
+					"top": 22,
+					"width": 200,
+					"height": 32,
+					"fontSize": 18,
+					"fontFamily": "Georgia",
+					"stroke": "#F2B279",
+					"fill": "transparent",
+					"enterable": false,
+					"borderStyle": "none",
+					"hideFocusRing": true,
+					"textAlign": "right",
+					"fontWeight": "bold"
+				},
+				"rLotsLabel": {
+					"type": "text",
+					"text": "LOT LEDGER  ·  received = consumed + remaining",
+					"left": 24,
+					"top": 96,
+					"width": 700,
+					"height": 18,
+					"fontSize": 11,
+					"fontFamily": "Helvetica Neue",
+					"stroke": "#8A3B12",
+					"textAlign": "left",
+					"fontWeight": "bold"
+				},
+				"rLots": {
+					"type": "listbox",
+					"left": 24,
+					"top": 118,
+					"width": 1032,
+					"height": 200,
+					"listboxType": "collection",
+					"dataSource": "Form.lotRows",
+					"rowHeight": "22px",
+					"verticalAlign": "middle",
+					"resizingMode": "legacy",
+					"selectionMode": "single",
+					"showHeaders": true,
+					"headerHeight": "24px",
+					"columns": [
+						{
+							"name": "lotCode",
+							"dataSource": "This.lotCode",
+							"width": 100,
+							"minWidth": 80,
+							"truncateMode": "none",
+							"verticalAlign": "middle",
+							"header": {
+								"name": "hdr_lotCode",
+								"text": "Lot"
+							},
+							"textAlign": "left"
+						},
+						{
+							"name": "beanName",
+							"dataSource": "This.beanName",
+							"width": 220,
+							"minWidth": 140,
+							"truncateMode": "none",
+							"verticalAlign": "middle",
+							"header": {
+								"name": "hdr_beanName",
+								"text": "Bean"
+							},
+							"textAlign": "left"
+						},
+						{
+							"name": "receivedText",
+							"dataSource": "This.receivedText",
+							"width": 130,
+							"minWidth": 90,
+							"truncateMode": "none",
+							"verticalAlign": "middle",
+							"header": {
+								"name": "hdr_receivedText",
+								"text": "Received"
+							},
+							"textAlign": "right"
+						},
+						{
+							"name": "consumedText",
+							"dataSource": "This.consumedText",
+							"width": 130,
+							"minWidth": 90,
+							"truncateMode": "none",
+							"verticalAlign": "middle",
+							"header": {
+								"name": "hdr_consumedText",
+								"text": "Consumed"
+							},
+							"textAlign": "right"
+						},
+						{
+							"name": "remainingText",
+							"dataSource": "This.remainingText",
+							"width": 130,
+							"minWidth": 90,
+							"truncateMode": "none",
+							"verticalAlign": "middle",
+							"header": {
+								"name": "hdr_remainingText",
+								"text": "Remaining"
+							},
+							"textAlign": "right"
+						},
+						{
+							"name": "statusText",
+							"dataSource": "This.statusText",
+							"width": 160,
+							"minWidth": 100,
+							"truncateMode": "none",
+							"verticalAlign": "middle",
+							"header": {
+								"name": "hdr_statusText",
+								"text": "Status"
+							},
+							"textAlign": "left"
+						}
+					]
+				},
+				"rRoastsLabel": {
+					"type": "text",
+					"text": "YIELD LEDGER  ·  green in = roasted out at the stated yield",
+					"left": 24,
+					"top": 330,
+					"width": 700,
+					"height": 18,
+					"fontSize": 11,
+					"fontFamily": "Helvetica Neue",
+					"stroke": "#8A3B12",
+					"textAlign": "left",
+					"fontWeight": "bold"
+				},
+				"rRoasts": {
+					"type": "listbox",
+					"left": 24,
+					"top": 352,
+					"width": 1032,
+					"height": 170,
+					"listboxType": "collection",
+					"dataSource": "Form.roastRows",
+					"rowHeight": "22px",
+					"verticalAlign": "middle",
+					"resizingMode": "legacy",
+					"selectionMode": "single",
+					"showHeaders": true,
+					"headerHeight": "24px",
+					"columns": [
+						{
+							"name": "batchCode",
+							"dataSource": "This.batchCode",
+							"width": 110,
+							"minWidth": 80,
+							"truncateMode": "none",
+							"verticalAlign": "middle",
+							"header": {
+								"name": "hdr_batchCode",
+								"text": "Batch"
+							},
+							"textAlign": "left"
+						},
+						{
+							"name": "roastDateText",
+							"dataSource": "This.roastDateText",
+							"width": 110,
+							"minWidth": 90,
+							"truncateMode": "none",
+							"verticalAlign": "middle",
+							"header": {
+								"name": "hdr_roastDateText",
+								"text": "Roasted"
+							},
+							"textAlign": "left"
+						},
+						{
+							"name": "greenText",
+							"dataSource": "This.greenText",
+							"width": 108,
+							"minWidth": 80,
+							"truncateMode": "none",
+							"verticalAlign": "middle",
+							"header": {
+								"name": "hdr_greenText",
+								"text": "Green in"
+							},
+							"textAlign": "right"
+						},
+						{
+							"name": "yieldText",
+							"dataSource": "This.yieldText",
+							"width": 108,
+							"minWidth": 80,
+							"truncateMode": "none",
+							"verticalAlign": "middle",
+							"header": {
+								"name": "hdr_yieldText",
+								"text": "Roasted out"
+							},
+							"textAlign": "right"
+						},
+						{
+							"name": "yieldPctText",
+							"dataSource": "This.yieldPctText",
+							"width": 110,
+							"minWidth": 70,
+							"truncateMode": "none",
+							"verticalAlign": "middle",
+							"header": {
+								"name": "hdr_yieldPctText",
+								"text": "Yield"
+							},
+							"textAlign": "right"
+						},
+						{
+							"name": "packedText",
+							"dataSource": "This.packedText",
+							"width": 110,
+							"minWidth": 76,
+							"truncateMode": "none",
+							"verticalAlign": "middle",
+							"header": {
+								"name": "hdr_packedText",
+								"text": "Packed"
+							},
+							"textAlign": "right"
+						},
+						{
+							"name": "unpackedText",
+							"dataSource": "This.unpackedText",
+							"width": 120,
+							"minWidth": 80,
+							"truncateMode": "none",
+							"verticalAlign": "middle",
+							"header": {
+								"name": "hdr_unpackedText",
+								"text": "Unpacked"
+							},
+							"textAlign": "right"
+						},
+						{
+							"name": "statusText",
+							"dataSource": "This.statusText",
+							"width": 120,
+							"minWidth": 80,
+							"truncateMode": "none",
+							"verticalAlign": "middle",
+							"header": {
+								"name": "hdr_statusText",
+								"text": "Status"
+							},
+							"textAlign": "left"
+						}
+					]
+				},
+				"rPacksLabel": {
+					"type": "text",
+					"text": "REMAINING-BAG LEDGER  ·  packed = allocated + on shelf",
+					"left": 24,
+					"top": 534,
+					"width": 700,
+					"height": 18,
+					"fontSize": 11,
+					"fontFamily": "Helvetica Neue",
+					"stroke": "#8A3B12",
+					"textAlign": "left",
+					"fontWeight": "bold"
+				},
+				"rPacks": {
+					"type": "listbox",
+					"left": 24,
+					"top": 556,
+					"width": 1032,
+					"height": 140,
+					"listboxType": "collection",
+					"dataSource": "Form.packRows",
+					"rowHeight": "22px",
+					"verticalAlign": "middle",
+					"resizingMode": "legacy",
+					"selectionMode": "single",
+					"showHeaders": true,
+					"headerHeight": "24px",
+					"columns": [
+						{
+							"name": "packCode",
+							"dataSource": "This.packCode",
+							"width": 130,
+							"minWidth": 90,
+							"truncateMode": "none",
+							"verticalAlign": "middle",
+							"header": {
+								"name": "hdr_packCode",
+								"text": "Pack run"
+							},
+							"textAlign": "left"
+						},
+						{
+							"name": "bagText",
+							"dataSource": "This.bagText",
+							"width": 160,
+							"minWidth": 110,
+							"truncateMode": "none",
+							"verticalAlign": "middle",
+							"header": {
+								"name": "hdr_bagText",
+								"text": "Contents"
+							},
+							"textAlign": "left"
+						},
+						{
+							"name": "packedText",
+							"dataSource": "This.packedText",
+							"width": 160,
+							"minWidth": 90,
+							"truncateMode": "none",
+							"verticalAlign": "middle",
+							"header": {
+								"name": "hdr_packedText",
+								"text": "Packed"
+							},
+							"textAlign": "right"
+						},
+						{
+							"name": "allocatedText",
+							"dataSource": "This.allocatedText",
+							"width": 160,
+							"minWidth": 90,
+							"truncateMode": "none",
+							"verticalAlign": "middle",
+							"header": {
+								"name": "hdr_allocatedText",
+								"text": "Allocated"
+							},
+							"textAlign": "right"
+						},
+						{
+							"name": "remainingText",
+							"dataSource": "This.remainingText",
+							"width": 160,
+							"minWidth": 90,
+							"truncateMode": "none",
+							"verticalAlign": "middle",
+							"header": {
+								"name": "hdr_remainingText",
+								"text": "On shelf"
+							},
+							"textAlign": "right"
+						},
+						{
+							"name": "statusText",
+							"dataSource": "This.statusText",
+							"width": 180,
+							"minWidth": 100,
+							"truncateMode": "none",
+							"verticalAlign": "middle",
+							"header": {
+								"name": "hdr_statusText",
+								"text": "Status"
+							},
+							"textAlign": "left"
+						}
+					]
+				},
+				"rFooterBand": {
+					"type": "rectangle",
+					"left": 24,
+					"top": 710,
+					"width": 1032,
+					"height": 1,
+					"fill": "#E3D5C3",
+					"stroke": "transparent",
+					"strokeWidth": 1,
+					"borderRadius": 0
+				},
+				"rStatus": {
+					"type": "input",
+					"dataSource": "Form.statusText",
+					"dataSourceTypeHint": "text",
+					"left": 24,
+					"top": 718,
+					"width": 620,
+					"height": 28,
+					"fontSize": 17,
+					"fontFamily": "Helvetica Neue",
+					"stroke": "#2A1A12",
+					"fill": "transparent",
+					"enterable": false,
+					"borderStyle": "none",
+					"hideFocusRing": true,
+					"textAlign": "left",
+					"fontWeight": "bold"
+				},
+				"rChecked": {
+					"type": "input",
+					"dataSource": "Form.checkedAtText",
+					"dataSourceTypeHint": "text",
+					"left": 24,
+					"top": 748,
+					"width": 780,
+					"height": 18,
+					"fontSize": 10,
+					"fontFamily": "Helvetica Neue",
+					"stroke": "#7A6555",
+					"fill": "transparent",
+					"enterable": false,
+					"borderStyle": "none",
+					"hideFocusRing": true,
+					"textAlign": "left"
+				},
+				"btnCloseReport": {
+					"type": "button",
+					"text": "Close",
+					"left": 960,
+					"top": 716,
+					"width": 96,
+					"height": 32,
+					"style": "regular",
+					"fontSize": 13,
+					"stroke": "#2A1A12",
+					"textAlign": "center",
+					"method": "ObjectMethods/btnCloseReport.4dm",
+					"events": [
+						"onClick"
+					]
+				}
+			}
+		}
+	]
+}

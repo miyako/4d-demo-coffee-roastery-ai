@@ -1,0 +1,116 @@
+{
+	"suite": "acceptance",
+	"failures": 0,
+	"checks": [
+		{
+			"label": "sample lot starts with 20 kg available",
+			"ok": true,
+			"detail": "remaining=20.00"
+		},
+		{
+			"label": "roast of 5 kg green yielding 4 kg is created",
+			"ok": true,
+			"detail": "Roast R-2026-002 created: 5.00 kg green in, 4.00 kg roasted out."
+		},
+		{
+			"label": "lot stock drops from 20 kg to 15 kg",
+			"ok": true,
+			"detail": "remaining=15.00"
+		},
+		{
+			"label": "batch stores 5 kg in and 4 kg out",
+			"ok": true,
+			"detail": "green=5.00 yield=4.00"
+		},
+		{
+			"label": "sixteen 250 g bags are packed",
+			"ok": true,
+			"detail": "Packed 16 bags of 250 g (4.00 kg) as P-2026-002."
+		},
+		{
+			"label": "packing uses the whole 4 kg yield",
+			"ok": true,
+			"detail": "packed=4.00 kg unpacked=0.00 kg bags=16"
+		},
+		{
+			"label": "ten bags are allocated",
+			"ok": true,
+			"detail": "Allocated 10 bag(s) to Harbor Café as A-2026-002. 6 bag(s) remain in P-2026-002."
+		},
+		{
+			"label": "six bags remain after allocation",
+			"ok": true,
+			"detail": "remaining=6 allocated=10"
+		},
+		{
+			"label": "allocation above remaining stock is rejected",
+			"ok": true,
+			"detail": "Only 6 bag(s) remain in P-2026-002. Requested 7; the allocation was rejected and nothing was saved."
+		},
+		{
+			"label": "rejected allocation saved nothing",
+			"ok": true,
+			"detail": "saved allocations=1"
+		},
+		{
+			"label": "allocation equal to remaining stock is accepted",
+			"ok": true,
+			"detail": "Allocated 6 bag(s) to Exact fit as A-2026-003. 0 bag(s) remain in P-2026-002."
+		},
+		{
+			"label": "remaining bags reach zero without going negative",
+			"ok": true,
+			"detail": "remaining=0"
+		},
+		{
+			"label": "lot report reconciles 20 - 5 = 15 kg",
+			"ok": true,
+			"detail": "received=20.00 kg consumed=5.00 kg remaining=15.00 kg"
+		},
+		{
+			"label": "yield report reconciles 4 kg out and 4 kg packed",
+			"ok": true,
+			"detail": "yield=4.00 kg packed=4.00 kg"
+		},
+		{
+			"label": "remaining-bag report shows 16 packed, 16 allocated, 0 left",
+			"ok": true,
+			"detail": "packed=16 × 250 g allocated=16 bags remaining=0 bags"
+		},
+		{
+			"label": "whole ledger reports no issues",
+			"ok": true,
+			"detail": "All stock ledgers balance."
+		}
+	],
+	"lot": {
+		"lotCode": "L-2026-001",
+		"beanName": "Gedeb Washed",
+		"receivedText": "20.00 kg",
+		"consumedText": "5.00 kg",
+		"remainingText": "15.00 kg",
+		"statusText": "Balanced",
+		"ok": true
+	},
+	"roast": {
+		"batchCode": "R-2026-002",
+		"roastDateText": "2026-12-25",
+		"greenText": "5.00 kg",
+		"yieldText": "4.00 kg",
+		"yieldPctText": "80.0 %",
+		"packedText": "4.00 kg",
+		"unpackedText": "0.00 kg",
+		"statusText": "Balanced",
+		"ok": true
+	},
+	"pack": {
+		"packCode": "P-2026-002",
+		"bagText": "16 × 250 g",
+		"packedText": "4.00 kg",
+		"allocatedText": "16 bags",
+		"remainingText": "0 bags",
+		"statusText": "Balanced",
+		"ok": true
+	},
+	"issues": 0
+}

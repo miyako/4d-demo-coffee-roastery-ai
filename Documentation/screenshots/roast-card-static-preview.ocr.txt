@@ -1,0 +1,94 @@
+0.02,0.94 EMBER & OAK
+0.02,0.92 MICRO-ROASTERY • ROAST BATCH TRACEABILITY
+0.03,0.84 GREEN LOTS
+0.03,0.81 Lot
+0.09,0.81 Bean
+0.17,0.81 Left
+0.03,0.78 This.lotCode
+0.10,0.78 This.beanName ainingText
+0.03,0.54 ROAST BATCHES
+0.03,0.51 Batch
+0.10,0.51 Roasted
+0.17,0.51 Green
+0.03,0.48 This.batchCo‹| This.roastDate :.greenText
+0.03,0.10 Pick a batch. Its lot, yield, packs and allocations are
+0.03,0.09 rebuilt from the ledgers.
+0.03,0.02 Nothing here is a stored total.
+0.27,0.84 ROAST CARD
+0.28,0.79 Form.wBatchCode
+0.27,0.77 Form.wBatchMeta
+0.28,0.73 GREEN IN
+0.42,0.73 ROASTED OUT
+0.56,0.73 YIELD
+0.28,0.69 Form.wGreen
+0.42,0.69 Form.wYieldT
+0.56,0.69 Form.wYieldPct
+0.28,0.63 START A ROAST FROM A GREEN LOT
+0.28,0.57 Form.draftLot
+0.40,0.60 GREEN kg
+0.40,0.57 Form.draft
+0.41,0.55 GroonKa
+0.45,0.60 YIELD kg
+0.51,0.60 ROAST
+0.46,0.57 Form.draft
+0.51,0.57 Form.draftLe
+0.47,0.55 VioldKa vol
+0.61,0.56 Create roast
+0.27,0.51 PACK THE ROAST
+0.27,0.49 BAG GRAMS
+0.28,0.46 Form.pack
+0.30,0.44 Grame
+0.34,0.49 BAGS
+0.34,0.46 Form.pack
+0.36,0.44 Count
+0.42,0.45 Add pack run
+0.27,0.41 PACK RUNS • SELECT ONE TO ALLOCATE FROM
+0.28,0.38 Pack
+0.35,0.38 Contents
+0.28,0.36 This.packCode
+0.35,0.36 This.bagText
+0.43,0.38 Packed
+0.50,0.38 Allocated
+0.55,0.38 Shelf status
+0.43,0.36 s.packedText is.allocated This.remainingText
+0.28,0.27 ALLOCATE FROM THE SELECTED PACK
+0.27,0.24 CUSTOMER
+0.27,0.21 Form.allocCustomer
+0.28,0.17 ALLOCATION LEDGER
+0.28,0.14 Allocation
+0.35,0.14 Customer
+0.28,0.11 This.allocCode This.customer
+0.62,0.26 Form.wPackFocus
+0.44,0.24 BAGS
+0.45,0.21 Form.allo
+0.46,0.20 cBaas
+0.52,0.21 Allocate
+0.51,0.14 Bags
+0.52,0.11 This.bagText
+0.58,0.14 Pack
+0.58,0.11 This.packCode
+0.28,0.01 Form.statusMessage
+0.81,0.94 Guide
+0.74,0.84 PROVENANCE FLOW
+0.74,0.82 One batch, from green lot to shelf
+0.75,0.79 GUIDED RECONCILIATION
+0.75,0.77 Form.tutProgress
+0.75,0.72 Form.tutTitle
+0.90,0.94 Reports
+0.75,0.56 Form.tutBody
+0.78,0.41 Next step
+0.89,0.41 Hide tour
+0.74,0.33 LEDGER SNAPSHOT
+0.74,0.31 BAGS PACKED
+0.74,0.28 BAGS ALLOCATED
+0.74,0.25 BAGS REMAIN
+0.74,0.20 ROAST PACKED
+0.74,0.17 ROAST UNPACKED
+0.74,0.12 Form.wPackFocus
+0.88,0.30 Form.wTotalBagsText
+0.88,0.28 Form.wAllocatedText
+0.86,0.24 Form.wRemainingBa
+0.89,0.20 Form.wPackedText
+0.88,0.17 Form.wUnpackedText
+0.74,0.06 Every figure is recomputed from the database each time the
+0.74,0.04 card opens - stored counters cannot drift.

@@ -1,0 +1,51 @@
+{
+	"suite": "seed-tutorial",
+	"failures": 0,
+	"checks": [
+		{
+			"label": "first seed creates the sample chain",
+			"ok": true,
+			"detail": "lots=4"
+		},
+		{
+			"label": "second seed is a no-op and duplicates nothing",
+			"ok": true,
+			"detail": "returned=False lots=4"
+		},
+		{
+			"label": "the sample lot is left untouched at 20 kg",
+			"ok": true,
+			"detail": "remaining=20.00"
+		},
+		{
+			"label": "first launch starts the tour at step 1 of 5",
+			"ok": true,
+			"detail": "STEP 1 OF 5"
+		},
+		{
+			"label": "advancing reaches step 5 of 5",
+			"ok": true,
+			"detail": "STEP 5 OF 5"
+		},
+		{
+			"label": "finishing the tour hides it",
+			"ok": true,
+			"detail": "active=False"
+		},
+		{
+			"label": "reopening a finished tour restarts at step 1",
+			"ok": true,
+			"detail": "STEP 1 OF 5"
+		},
+		{
+			"label": "hide then resume keeps the current step",
+			"ok": true,
+			"detail": "STEP 2 OF 5"
+		},
+		{
+			"label": "closing the tour persists its hidden state",
+			"ok": true,
+			"detail": "active=False"
+		}
+	]
+}

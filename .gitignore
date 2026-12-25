@@ -29,3 +29,9 @@ Resources/*.lproj/syntax*.json
 /output/
 *.log
 test-results/
+/tools/4dform/
+
+# Compiler output and local test scratch
+compile.json
+test-data/
+previews/

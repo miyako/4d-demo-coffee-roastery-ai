@@ -1,0 +1,47 @@
+{
+	"suite": "reopen",
+	"failures": 0,
+	"checks": [
+		{
+			"label": "lot reopens with 15 kg remaining after 5 kg consumed",
+			"ok": true,
+			"detail": "received=20.00 remaining=15.00"
+		},
+		{
+			"label": "roast batch reopens with 5 kg green and 4 kg yield",
+			"ok": true,
+			"detail": "batch=R-2026-002"
+		},
+		{
+			"label": "pack run reopens as 16 × 250 g",
+			"ok": true,
+			"detail": "pack=P-2026-002"
+		},
+		{
+			"label": "pack run has 16 bags allocated after reopening",
+			"ok": true,
+			"detail": "allocated=16"
+		},
+		{
+			"label": "lot report still shows 20, 5, 15 kg",
+			"ok": true,
+			"detail": "20.00 kg / 5.00 kg / 15.00 kg"
+		},
+		{
+			"label": "yield report still shows 4 kg yield, 4 kg packed, 0 kg unpacked",
+			"ok": true,
+			"detail": "4.00 kg / 4.00 kg / 0.00 kg"
+		},
+		{
+			"label": "pack report still shows 16 bags allocated and 0 remaining",
+			"ok": true,
+			"detail": "16 bags allocated, 0 bags remaining"
+		},
+		{
+			"label": "no ledger issue after reopening",
+			"ok": true,
+			"detail": "All stock ledgers balance."
+		}
+	],
+	"issues": 0
+}
